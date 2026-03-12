@@ -1,5 +1,5 @@
 {
-  "name": "@tronlink/mcp-core",
+  "name": "@tronlink/tronlink-mcp-core",
   "version": "0.1.0",
   "description": "TronLink MCP Core - Core library for building TronLink MCP servers",
   "license": "MIT",
@@ -46,6 +46,14 @@
     "playwright": "^1.49.0",
     "typescript": "^5.3.0",
     "vitest": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TronLink/tronlink-mcp-core.git"
+  },
+  "homepage": "https://github.com/TronLink/tronlink-mcp-core#readme",
+  "bugs": {
+    "url": "https://github.com/TronLink/tronlink-mcp-core/issues"
   },
   "engines": {
     "node": ">=20.0.0"

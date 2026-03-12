@@ -1,4 +1,11 @@
-# @tronlink/mcp-core
+# tronlink-mcp-core
+
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+![TRON Network](https://img.shields.io/badge/Network-TRON-red)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.3+-3178C6)
+![MCP](https://img.shields.io/badge/MCP-1.12.0+-blue)
+![TronLink](https://img.shields.io/badge/TronLink-MCP_Core-purple)
+![npm](https://img.shields.io/badge/npm-@tronlink/tronlink--mcp--core-CB3837)
 
 TronLink MCP Core Library — the foundational framework for building TronLink MCP servers.
 
